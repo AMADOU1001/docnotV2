@@ -347,18 +347,21 @@ const DocumentEditor = () => {
             <p className="text-center font-bold mb-6">REÇOIS CE JOUR LA DÉCLARATION SOLENNELLE DE  :</p>
 
             <p className="mb-6 indent-8">
-             MONSIEUR JEAN BENOIT FAYE, né le [DATE DE NAISSANCE] à [LIEU DE NAISSANCE], de nationalité sénégalaise, titulaire de la Carte Nationale d’Identité n° [NUMÉRO CNI], demeurant et domicilié à [TON ADRESSE À DAKAR], profession : Transporteur Routier.
-LEQUEL A DÉCLARÉ SOUS SERMENT ET EN SA PURE CONSCIENCE CE QUI SUIT :
-1.
-SUR L’ABSENCE DU TERRITOIRE : Qu’au cours de la période allant du [DATE DÉBUT JANVIER 2026] au [DATE FIN JANVIER 2026], le comparant se trouvait physiquement hors de la ville de Dakar, plus précisément en République du Mali (axe Bamako-Kayes), pour des raisons professionnelles impérieuses liées à l’immobilisation technique de son véhicule de transport (Camion immatriculé [NUMÉRO PLAQUE]).
-2.
-SUR LE RECOURS À UN TIERS : Que se trouvant dans l’impossibilité matérielle de se rendre à son agence bancaire sise à Dakar pour obtenir les justificatifs financiers requis pour sa demande de visa canadien, le comparant a mandaté un tiers intermédiaire (dénommé dans la plainte jointe au dossier) pour effectuer cette démarche administrative en son nom.
-3.
-SUR LA MÉCONNAISSANCE DU FAUX : Que le comparant affirme n’avoir eu aucune connaissance du caractère apocryphe ou falsifié du relevé bancaire de la Banque Islamique du Sénégal (BIS) qui lui a été transmis par ledit intermédiaire via messagerie électronique. Qu’il a utilisé ce document de bonne foi, croyant en son authenticité, et n’a jamais eu l’intention de commettre une fausse déclaration ou de tromper les autorités canadiennes.
-4.
-SUR LES POURSUITES ENGAGÉES : Qu’ayant découvert la supercherie suite à la notification d’IRCC, le comparant a immédiatement instruit une procédure judiciaire (plainte contre X) pour escroquerie et faux, dont copie est annexée aux présentes.
-EN FOI DE QUOI, J’AI DÉLIVRÉ LA PRÉSENTE ATTESTATION NOTARIÉE À MONSIEUR JEAN BENOIT FAYE, APRÈS LECTURE FAITE ET SIGNATURE DU COMPARANT, POUR SERVIR ET VALOIR CE QUE DE DROIT DEVANT LES AUTORITÉS D’IMMIGRATION CANADIENNES.
-<p>
+  MONSIEUR JEAN BENOIT FAYE, né le [DATE DE NAISSANCE] à [LIEU DE NAISSANCE], de nationalité sénégalaise, titulaire de la Carte Nationale d’Identité n° [NUMÉRO CNI], demeurant et domicilié à [TON ADRESSE À DAKAR], profession : Transporteur Routier.
+  <br /><br />
+  LEQUEL A DÉCLARÉ SOUS SERMENT ET EN SA PURE CONSCIENCE CE QUI SUIT :
+  <br /><br />
+  1. SUR L’ABSENCE DU TERRITOIRE : Qu’au cours de la période allant du [DATE DÉBUT JANVIER 2026] au [DATE FIN JANVIER 2026], le comparant se trouvait physiquement hors de la ville de Dakar, plus précisément en République du Mali (axe Bamako-Kayes), pour des raisons professionnelles impérieuses liées à l’immobilisation technique de son véhicule de transport (Camion immatriculé [NUMÉRO PLAQUE]).
+  <br /><br />
+  2. SUR LE RECOURS À UN TIERS : Que se trouvant dans l’impossibilité matérielle de se rendre à son agence bancaire sise à Dakar pour obtenir les justificatifs financiers requis pour sa demande de visa canadien, le comparant a mandaté un tiers intermédiaire (dénommé dans la plainte jointe au dossier) pour effectuer cette démarche administrative en son nom.
+  <br /><br />
+  3. SUR LA MÉCONNAISSANCE DU FAUX : Que le comparant affirme n’avoir eu aucune connaissance du caractère apocryphe ou falsifié du relevé bancaire de la Banque Islamique du Sénégal (BIS) qui lui a été transmis par ledit intermédiaire via messagerie électronique. Qu’il a utilisé ce document de bonne foi, croyant en son authenticité, et n’a jamais eu l’intention de commettre une fausse déclaration ou de tromper les autorités canadiennes.
+  <br /><br />
+  4. SUR LES POURSUITES ENGAGÉES : Qu’ayant découvert la supercherie suite à la notification d’IRCC, le comparant a immédiatement instruit une procédure judiciaire (plainte contre X) pour escroquerie et faux, dont copie est annexée aux présentes.
+  <br /><br />
+  EN FOI DE QUOI, J’AI DÉLIVRÉ LA PRÉSENTE ATTESTATION NOTARIÉE À MONSIEUR JEAN BENOIT FAYE, APRÈS LECTURE FAITE ET SIGNATURE DU COMPARANT, POUR SERVIR ET VALOIR CE QUE DE DROIT DEVANT LES AUTORITÉS D’IMMIGRATION CANADIENNES.
+</p>
+
 
             <p className="mb-8 indent-8">
               En foi de quoi, je délivre la présente attestation à {formData.beneficiaire}, pour servir et valoir ce que de droit.
