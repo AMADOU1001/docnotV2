@@ -358,8 +358,7 @@ SUR LA MÉCONNAISSANCE DU FAUX : Que le comparant affirme n’avoir eu aucune co
 4.
 SUR LES POURSUITES ENGAGÉES : Qu’ayant découvert la supercherie suite à la notification d’IRCC, le comparant a immédiatement instruit une procédure judiciaire (plainte contre X) pour escroquerie et faux, dont copie est annexée aux présentes.
 EN FOI DE QUOI, J’AI DÉLIVRÉ LA PRÉSENTE ATTESTATION NOTARIÉE À MONSIEUR JEAN BENOIT FAYE, APRÈS LECTURE FAITE ET SIGNATURE DU COMPARANT, POUR SERVIR ET VALOIR CE QUE DE DROIT DEVANT LES AUTORITÉS D’IMMIGRATION CANADIENNES.
-FAIT À DAKAR,
-LE [DATE DU JOUR, EX: 17 FÉVRIER 2026]</p>
+<p>
 
             <p className="mb-8 indent-8">
               En foi de quoi, je délivre la présente attestation à {formData.beneficiaire}, pour servir et valoir ce que de droit.
