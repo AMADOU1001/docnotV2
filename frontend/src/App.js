@@ -344,7 +344,7 @@ const DocumentEditor = () => {
               JE SOUSSIGNÉE, MAÎTRE {formData.notaireName}, NOTAIRE MEMBRE DE LA SOCIÉTÉ CIVILE PROFESSIONNELLE DÉNOMMÉE « {formData.societeName} », TITULAIRE DE LA CHARGE DE {formData.chargeVille}, AYANT SON SIÈGE SOCIAL À DAKAR, {formData.siegeAdresse},
             </p>
 
-            <p className="text-center font-bold mb-6">CERTIFIE ET ATTESTE QUE :</p>
+            <p className="text-center font-bold mb-6">REÇOIS CE JOUR LA DÉCLARATION SOLENNELLE DE :</p>
 
             <p className="mb-6 indent-8">
               Les formalités de partage entre {formData.personnes} avec attribution au profit de ce dernier du lot {formData.lotNumber} à distraire du Titre Foncier {formData.titreFoncier}, d'une contenance superficielle de {formData.superficie}, sont en cours en l'office notarial dénommé en tête des présentes.
