@@ -1,0 +1,117 @@
+{
+  "application_name": "NotaryDoc Editor",
+  "theme_strategy": "light",
+  "design_philosophy": {
+    "core_identity": "E1 - The Anti-AI Designer (applied to a strict legal context)",
+    "aesthetic": "Professional, authoritative, clean, and paper-focused.",
+    "emotional_tone": "Trust, precision, legality.",
+    "layout_concept": "Split-screen: 'The Workbench' (Dark Editor) vs 'The Document' (White Paper)."
+  },
+  "typography": {
+    "font_family": {
+      "ui_primary": "Inter, sans-serif",
+      "document_heading": "Playfair Display, serif",
+      "document_body": "EB Garamond, serif",
+      "document_handwriting": "Dancing Script, cursive"
+    },
+    "scale": {
+      "h1": "text-4xl font-bold tracking-tight",
+      "h2": "text-2xl font-semibold tracking-tight",
+      "body": "text-base leading-relaxed",
+      "small": "text-sm text-muted-foreground"
+    }
+  },
+  "colors": {
+    "palette": {
+      "primary": "#0f172a",
+      "secondary": "#b45309",
+      "background": "#f1f5f9",
+      "paper": "#ffffff",
+      "text_primary": "#1e293b",
+      "text_secondary": "#64748b",
+      "border": "#e2e8f0"
+    },
+    "usage": {
+      "editor_sidebar": "bg-slate-900 text-slate-50",
+      "editor_input": "bg-slate-800 border-slate-700 text-slate-100 placeholder:text-slate-500",
+      "preview_area": "bg-slate-100",
+      "document_paper": "bg-white shadow-2xl",
+      "accent_gold": "text-amber-700 border-amber-700"
+    }
+  },
+  "layout_structure": {
+    "container": "flex h-screen w-full overflow-hidden",
+    "sidebar": "w-full md:w-1/3 lg:w-1/4 h-full overflow-y-auto p-6 border-r border-slate-800 bg-slate-900",
+    "main_content": "flex-1 h-full overflow-y-auto p-8 bg-slate-100 flex justify-center items-start",
+    "paper_preview": "w-[210mm] min-h-[297mm] bg-white p-[20mm] shadow-2xl transition-all duration-300 ease-in-out transform origin-top hover:scale-[1.01]",
+    "header_section": "flex items-center justify-between mb-8 border-b-2 border-slate-900 pb-4",
+    "footer_section": "mt-12 pt-4 border-t border-slate-300 text-center text-xs text-slate-500"
+  },
+  "components": {
+    "shadcn_components": [
+      "Button",
+      "Input",
+      "Textarea",
+      "Label",
+      "Separator",
+      "ScrollArea",
+      "Card"
+    ],
+    "custom_components": [
+      {
+        "name": "DocumentHeader",
+        "description": "Top section of the paper with logo placeholder and notary details.",
+        "style": "font-serif text-center mb-8"
+      },
+      {
+        "name": "AttestationTitle",
+        "description": "Main title 'ATTESTATION' in elegant script or bold serif.",
+        "style": "text-4xl font-serif font-bold text-center uppercase tracking-widest my-8 border-b-2 border-black/10 pb-2 inline-block"
+      },
+      {
+        "name": "EditableField",
+        "description": "A span in the document that highlights on hover and matches the input field.",
+        "style": "cursor-pointer hover:bg-yellow-100 transition-colors px-1 rounded"
+      }
+    ]
+  },
+  "assets": {
+    "icons": [
+      "Scale (Lucide React) - For Logo",
+      "FileText (Lucide React) - For Document",
+      "Download (Lucide React) - For Action",
+      "PenTool (Lucide React) - For Edit Mode"
+    ],
+    "images": []
+  },
+  "universal_guidelines": [
+    "Do NOT use standard 'centered everything' layout for the UI. Use a strict split-pane dashboard.",
+    "The Document Preview MUST look exactly like an A4 paper (210mm width).",
+    "Use 'Playfair Display' for all legal headings to convey authority.",
+    "Use 'EB Garamond' for body text to mimic printed legal documents.",
+    "Ensure the PDF download captures the exact CSS styling of the preview.",
+    "The Editor inputs should update the Preview in real-time.",
+    "Maintain high contrast in the document (Black text on White).",
+    "Use a deep, rich Slate-900 for the editor panel to reduce eye strain and separate 'tools' from 'product'."
+  ],
+  "functionality_requirements": {
+    "pdf_generation": "Use window.print() styling or html2pdf.js to ensure WYSIWYG.",
+    "live_preview": "React state binding between inputs and document text.",
+    "editable_areas": [
+      "Notary Name",
+      "Office Address",
+      "Date",
+      "Client Name",
+      "Attestation Body Text",
+      "Reference Number"
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Setup the split layout first: Sidebar (Inputs) vs Main (Preview).",
+    "2. Implement the 'Paper' component with fixed A4 dimensions (w-[210mm]).",
+    "3. Use the specified fonts. You may need to import them via Google Fonts in index.css.",
+    "4. Create the 'Attestation' document structure inside the Paper component.",
+    "5. Link the inputs to the document text state.",
+    "6. Add the Download PDF functionality."
+  ]
+}
